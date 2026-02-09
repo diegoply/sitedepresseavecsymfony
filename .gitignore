@@ -1,0 +1,76 @@
+# ----------------------
+# Symfony / PHP
+# ----------------------
+/var/
+/vendor/
+/node_modules/
+.env
+.env.local
+.env.local.php
+/.idea/
+/*.iml
+/.vscode/
+/.phpunit.result.cache
+/.php_cs.cache
+
+# ----------------------
+# Logs & cache
+# ----------------------
+/var/cache/
+/var/log/
+/var/sessions/
+
+# ----------------------
+# Symfony build artifacts
+# ----------------------
+/public/build/
+/public/bundles/
+/public/media/
+
+# ----------------------
+# Composer
+# ----------------------
+composer.lock
+
+# ----------------------
+# npm / yarn / pnpm
+# ----------------------
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ----------------------
+# OS generated files
+# ----------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*.swo
+
+# ----------------------
+# JetBrains IDEs
+# ----------------------
+.idea/
+/*.iml
+
+# ----------------------
+# Visual Studio Code
+# ----------------------
+.vscode/
+
+# ----------------------
+# PHPUnit
+# ----------------------
+.phpunit.result.cache
+
+# ----------------------
+# Symfony binary
+# ----------------------
+/symfony.lock
+
+# ----------------------
+# Optional files to ignore
+# ----------------------
+/public/uploads/
